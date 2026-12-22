@@ -70,7 +70,7 @@ Copy `.example.env` to `.env` and fill in your values:
 
 ```ini
 OPENROUTER_API_KEY=sk-or-v1-...
-LLM_MODEL=google/gemini-2.5-flash
+LLM_MODEL=google/gemini-3.8-flash
 SQL_HOST=db
 SQL_USER=your_mysql_user
 SQL_PASSWORD=your_mysql_password
